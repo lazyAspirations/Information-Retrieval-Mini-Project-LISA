@@ -1,0 +1,12 @@
+numpy>=2.3,<3
+pandas>=2.3,<3
+scikit-learn>=1.8,<2
+scipy>=1.17,<2
+nltk>=3.9,<4
+matplotlib>=3.10,<4
+
+# Exécution du notebook
+nbformat>=5.10,<6
+nbconvert>=7.16,<8
+ipykernel>=7.1,<8
+jupyter-client>=8.6,<9
